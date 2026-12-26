@@ -1,0 +1,28 @@
+receta,insumo,cantidad
+Berenjenas,berenjena,0.4
+Berenjenas,vinagre,0.2
+Berenjenas,aceite de girasol,0.1
+Berenjenas,condimentos,0.004
+Porotos,porotos,0.12
+Porotos,verduras,0.1
+Porotos,vinagre,0.05
+Porotos,aceite de girasol,0.09
+Porotos,condimentos,0.004
+Aceitunas,aceitunas,0.25
+Aceitunas,aceite de girasol,0.05
+Aceitunas,condimentos,0.005
+Garbanzos,garbanzos,0.15
+Garbanzos,aceite de oliva,0.03
+Garbanzos,condimentos,0.004
+Focaccia,harina,0.6
+Focaccia,aceite de oliva,0.06
+Focaccia,verduras,0.3
+Focaccia,condimentos,0.005
+Carne braseada,carne,1
+Carne braseada,verduras,0.6
+Carne braseada,pan,18
+Carne braseada,condimentos,0.02
+Arrollado,pollo,1
+Arrollado,queso,0.35
+Arrollado,verduras,1.5
+Arrollado,condimentos,0.02

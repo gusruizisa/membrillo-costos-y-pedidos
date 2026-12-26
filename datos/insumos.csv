@@ -1,0 +1,19 @@
+insumo,precio,unidad,confirmado
+berenjena,1800,kg,si
+porotos,4200,kg,si
+garbanzos,2000,kg,si
+aceitunas,8000,kg,si
+carne,11000,kg,si
+pollo,16000,unidad,si
+harina,1100,kg,si
+queso,12500,kg,si
+verduras,1900,kg,si
+aceite de girasol,3800,litro,si
+aceite de oliva,20000,litro,no
+vinagre,1400,litro,si
+condimentos,15000,kg,si
+pan,250,unidad,si
+frasco chico,1300,unidad,si
+frasco grande,2100,unidad,no
+pote,250,unidad,si
+caja,1000,unidad,no
